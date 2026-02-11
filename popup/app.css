@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Inter', system-ui, sans-serif;
+
+    /* Blue/Purple Gradient Theme
+     Dominant: Dark Blue/Slate
+     Brand: Blue (#3b82f6) -> Purple (#8b5cf6) gradients */
+
+    --color-primary-start: #3b82f6;
+    --color-primary-end: #8b5cf6;
+
+    /* Surfaces */
+    --color-bg: #0f172a;
+    /* Slate 900 */
+    --color-surface: #1e293b;
+    /* Slate 800 */
+    --color-surface-up: #334155;
+    /* Slate 700 */
+
+    /* Text */
+    --color-txt-main: #f8fafc;
+    /* Slate 50 */
+    --color-txt-sec: #94a3b8;
+    /* Slate 400 */
+    --color-txt-dim: #64748b;
+    /* Slate 500 */
+
+    /* Accents */
+    --color-accent-blue: #60a5fa;
+    --color-accent-purple: #a78bfa;
+}
+
+@keyframes float-up {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-float-up {
+    animation: float-up 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}

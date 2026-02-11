@@ -1,0 +1,27 @@
+{
+    "name": "extension-chrome-firefox",
+    "private": true,
+    "version": "0.1.0",
+    "type": "module",
+    "scripts": {
+        "dev": "bun run dev:chrome",
+        "dev:chrome": "cross-env TARGET_BROWSER=chrome vite build --watch --mode development",
+        "dev:firefox": "cross-env TARGET_BROWSER=firefox vite build --watch --mode development",
+        "build": "bun run build:chrome && bun run build:firefox",
+        "build:chrome": "cross-env TARGET_BROWSER=chrome vite build --mode production",
+        "build:firefox": "cross-env TARGET_BROWSER=firefox vite build --mode production"
+    },
+    "devDependencies": {
+        "@sveltejs/vite-plugin-svelte": "^5.0.0",
+        "@tailwindcss/vite": "^4.1.18",
+        "@tsconfig/svelte": "^5.0.0",
+        "@types/chrome": "^0.0.287",
+        "cross-env": "^10.1.0",
+        "svelte": "^5.0.0",
+        "svelte-check": "^4.0.0",
+        "tailwindcss": "^4.0.0",
+        "typescript": "~5.7.0",
+        "vite": "^6.0.0",
+        "vite-plugin-web-extension": "^4.0.0"
+    }
+}

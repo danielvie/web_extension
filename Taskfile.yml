@@ -1,0 +1,15 @@
+version: "3"
+
+tasks:
+  default:
+    deps: [main]
+
+  main:
+    aliases: [m]
+    cmds:
+      - bun run dev
+
+  firefox:
+    aliases: [f]
+    cmds:
+      - bun run dev:firefox
